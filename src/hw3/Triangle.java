@@ -1,4 +1,4 @@
-package hw1;
+package hw3;
 
 
 import java.util.Scanner;

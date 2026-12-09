@@ -1,4 +1,4 @@
-package hw1;
+package hw7;
 class EmployeeBasic {
 
     public double getSalary() {

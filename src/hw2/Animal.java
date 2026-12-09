@@ -1,4 +1,4 @@
-package hw1;
+package hw2;
 
 public class Animal {
 int age;

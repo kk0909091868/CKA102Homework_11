@@ -1,4 +1,4 @@
-package hw1;
+package hw4;
 
 public class CubeTest {
 
